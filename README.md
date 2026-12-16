@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # SteelGuard AI
 
 Streamlit dashboard for steel-strip defect inspection, grading, and validation analytics.
@@ -25,3 +26,7 @@ The current `config/grading_rules.yaml` is empty, so the dashboard uses the
 grading engine's illustrative defaults. Configure validated acceptance limits
 before using recommendations operationally. Decision-cost outputs are scenario
 units only; they are not currency or calibrated financial estimates.
+=======
+# STEEL_STRIP_DEFECT_GRADING
+Steel_Strip_Defect_Grading
+>>>>>>> 7a3b539d412eba7fc58cf0db3f7aded048eb9813
