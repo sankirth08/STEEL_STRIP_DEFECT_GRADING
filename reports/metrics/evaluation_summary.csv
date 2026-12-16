@@ -1,0 +1,12 @@
+Metric,Value
+Model,U-Net with ResNet34 Encoder
+Dataset,Severstal Steel Defect Detection
+Validation Images,1334
+Image Height,256
+Image Width,800
+Number of Classes,4
+Threshold,0.5
+Mean Dice,0.30577510597407564
+Mean IoU,0.223770518405223
+Mean Precision,0.6922375397456353
+Mean Recall,0.27852235774217615
