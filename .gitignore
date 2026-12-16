@@ -17,4 +17,15 @@ models/*.onnx
 # Temporary files
 .ipynb_checkpoints/
 .pytest_cache/
+*.logvenv/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+data/train_images/
+data/test_images/
+data/*.zip
+models/*.pth
+models/*.pt
+models/*.onnx
 *.log
