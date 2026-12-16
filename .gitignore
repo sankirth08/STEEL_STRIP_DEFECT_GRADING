@@ -1,30 +1,11 @@
-# Python environments
+.venv/
 venv/
-.venv/
-__pycache__/
-*.pyc
-
-# Dataset
-data/train_images/
-data/test_images/
-data/*.zip
-
-# Model checkpoints
-models/*.pth
-models/*.pt
-models/*.onnx
-
-# Temporary files
-.ipynb_checkpoints/
-.pytest_cache/
-*.logvenv/
-.venv/
 __pycache__/
 .ipynb_checkpoints/
 .pytest_cache/
 data/train_images/
 data/test_images/
-data/*.zip
+**/*.zip
 models/*.pth
 models/*.pt
 models/*.onnx
